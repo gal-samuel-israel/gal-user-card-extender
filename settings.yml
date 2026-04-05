@@ -15,5 +15,9 @@ enable_debug_for_all:
 enable_modal_only_for_admins:
   type: bool
   default: true
-  description: "disable to make this component visible to Non Admins (All users)"  
+  description: "disable to make this component visible to Non Admins (All users)"
+use_gjs:
+  type: bool
+  default: true
+  description: "Use the new .gjs outlet components instead of the legacy-compatible rendering"
   
