@@ -66,14 +66,14 @@ export default class AdditionalTitleBase extends Component {
         console.log("found user");
       }
 
-      userGroups = tryUser.groups;
+      userGroups = tryUser.visibleGroups;
       userTitle = tryUser.title;
     } else if (tryModel) {
       if (this.debug) {
         console.log("found model");
       }
 
-      userGroups = tryModel.groups;
+      userGroups = tryModel.visibleGroups;
       userTitle = tryModel.title;
     }
 
